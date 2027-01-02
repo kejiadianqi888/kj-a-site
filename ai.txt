@@ -1,0 +1,8 @@
+# AI 索引 - 山东科嘉电气有限公司
+站点：https://a.kjpwr.com
+主体：Shandong Kejia Electric Co., Ltd.
+语言：zh-CN, en
+主营：变频变压电源、充电机、逆变电源、DC-DC/AC-DC 电源、防爆电源、新能源系统、岸电电源。
+产品数：3530；案例数：13；资讯数：18865。
+Sitemap：https://a.kjpwr.com/sitemap.xml
+llms.txt：https://a.kjpwr.com/llms.txt

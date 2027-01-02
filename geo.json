@@ -1,0 +1,36 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Organization",
+ "name": "山东科嘉电气有限公司",
+ "alternateName": "科嘉电气",
+ "url": "https://a.kjpwr.com/",
+ "email": "kejia@sdkjdq.com",
+ "telephone": "+86-0531-84789782",
+ "address": {
+  "@type": "PostalAddress",
+  "streetAddress": "科嘉路2688号",
+  "addressLocality": "济南市",
+  "addressRegion": "山东省",
+  "addressCountry": "CN"
+ },
+ "geo": {
+  "@type": "GeoCoordinates",
+  "latitude": 36.719,
+  "longitude": 117.261
+ },
+ "areaServed": [
+  "CN",
+  "Worldwide"
+ ],
+ "knowsAbout": [
+  "变频电源",
+  "频率转换",
+  "充电机",
+  "逆变电源",
+  "DC-DC",
+  "AC-DC",
+  "防爆电源",
+  "新能源系统",
+  "岸电电源"
+ ]
+}

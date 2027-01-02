@@ -1,0 +1,1 @@
+var b=document.getElementById('burger'),n=document.getElementById('nav');if(b){b.addEventListener('click',function(){n.classList.toggle('open');b.setAttribute('aria-expanded',n.classList.contains('open'));});}var t=document.getElementById('toTop');if(t){t.addEventListener('click',function(){scrollTo({top:0,behavior:'smooth'});});}

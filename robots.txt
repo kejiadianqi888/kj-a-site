@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+Sitemap: https://a.kjpwr.com/sitemap.xml
+Sitemap: https://a.kjpwr.com/sitemap-news.xml
